@@ -38,6 +38,18 @@ javac -d out src/*.java
 java -cp out StreakWithStakes help
 ```
 
+## Running the Tests
+
+Download JUnit once, then compile and run the tests:
+
+```bash
+mkdir -p lib
+curl -L -o lib/junit-platform-console-standalone.jar https://repo1.maven.org/maven2/org/junit/platform/junit-platform-console-standalone/1.10.2/junit-platform-console-standalone-1.10.2.jar
+javac -d out src/*.java
+javac -d out -cp out:lib/junit-platform-console-standalone.jar tests/*.java
+java -jar lib/junit-platform-console-standalone.jar execute --class-path out --scan-class-path
+```
+
 ## Roadmap
 - [x] Set up repo, folder structure, and README
 - [x] Read command from terminal and print usage for invalid input
