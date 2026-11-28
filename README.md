@@ -1,4 +1,4 @@
-# Streak with Stakes
+# Streaks with Stakes
 
 A Java command-line study tracker that makes you commit to a real consequence before the week starts, then holds you to it.
 
