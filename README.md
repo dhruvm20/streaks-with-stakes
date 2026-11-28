@@ -29,6 +29,8 @@ The code is split into four classes:
 
 ![Streak with Stakes flowchart](docs/system_diagram.png)
 
+*Diagram shows the original plan. The final code also validates `commit` input, checks that a commitment exists before `done`, shows the longest streak, and shows a message when a week is completed.*
+
 ## Tech Stack
 
 - **Language:** Java (17 or newer)
