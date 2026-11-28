@@ -60,6 +60,7 @@ java -jar lib/junit-platform-console-standalone.jar execute --class-path out --s
 - [x] Count misses and display weekly status
 - [x] Show limit warning and broken-commitment message
 - [x] Handle missing or bad files, and add JUnit tests
+- [x] Feature: show longest streak in status (built on feature/longest-streak branch)
 
 ## System Diagram
 ![Streak with Stakes flowchart](docs/system_diagram.png)

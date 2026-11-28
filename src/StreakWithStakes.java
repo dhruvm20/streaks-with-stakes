@@ -140,6 +140,7 @@ public class StreakWithStakes {
             unit = " day";
         }
         System.out.println("Current streak: " + streak + unit);
+        System.out.println("Longest streak: " + StreakCalculator.longestStreak(checkIns) + " day(s)");
         if (!checkIns.contains(today)) {
             System.out.println("You haven't checked in today yet.");
         }

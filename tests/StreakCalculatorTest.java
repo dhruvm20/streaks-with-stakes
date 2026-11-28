@@ -72,4 +72,29 @@ public class StreakCalculatorTest {
         LocalDate twoWeeksLater = MON.plusDays(14);
         assertEquals(6, StreakCalculator.countMisses(dates(MON), MON, twoWeeksLater));
     }
+
+    @Test
+    void longestStreakIsZeroWithNoCheckIns() {
+        assertEquals(0, StreakCalculator.longestStreak(dates()));
+    }
+
+    @Test
+    void longestStreakIsOneForASingleCheckIn() {
+        assertEquals(1, StreakCalculator.longestStreak(dates(WED)));
+    }
+
+    @Test
+    void longestStreakFindsTheBestRunAcrossGaps() {
+        LocalDate lastWeek = MON.minusDays(7);
+        Set<LocalDate> history = dates(lastWeek, lastWeek.plusDays(1), lastWeek.plusDays(2),
+                MON, WED, THU);
+        assertEquals(3, StreakCalculator.longestStreak(history));
+    }
+
+    @Test
+    void longestStreakCanBeLongerThanTheCurrentOne() {
+        Set<LocalDate> history = dates(MON, TUE, WED, FRI);
+        assertEquals(3, StreakCalculator.longestStreak(history));
+        assertEquals(1, StreakCalculator.currentStreak(history, FRI));
+    }
 }

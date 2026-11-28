@@ -28,6 +28,31 @@ public class StreakCalculator {
     }
 
     /**
+     * Returns the longest run of back-to-back check-in days ever recorded.
+     */
+    public static int longestStreak(Set<LocalDate> checkIns) {
+        int longest = 0;
+
+        // Only start counting from the first day of a run (a day whose
+        // previous day has no check-in), then count forward like currentStreak.
+        for (LocalDate start : checkIns) {
+            if (checkIns.contains(start.minusDays(1))) {
+                continue;
+            }
+            int run = 0;
+            LocalDate day = start;
+            while (checkIns.contains(day)) {
+                run++;
+                day = day.plusDays(1);
+            }
+            if (run > longest) {
+                longest = run;
+            }
+        }
+        return longest;
+    }
+
+    /**
      * Returns how many days of the commitment week have no check-in,
      * from the week's start up to yesterday.
      */
