@@ -59,7 +59,7 @@ java -jar lib/junit-platform-console-standalone.jar execute --class-path out --s
 - [x] Calculate and display the current streak
 - [x] Count misses and display weekly status
 - [x] Show limit warning and broken-commitment message
-- [ ] Handle missing or bad files, and add JUnit tests
+- [x] Handle missing or bad files, and add JUnit tests
 
 ## System Diagram
 ![Streak with Stakes flowchart](docs/system_diagram.png)
