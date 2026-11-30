@@ -146,4 +146,4 @@ The 14 tests cover streak and miss-count edge cases: no check-ins, checking in t
 
 ## Demo
 
-Video walkthrough coming soon.
+[Video walkthrough](https://www.youtube.com/watch?v=xDO7dqOqxZs)
